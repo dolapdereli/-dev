@@ -1,0 +1,33 @@
+6. Sonsuz Döngüdeki Hayalet
+
+print("Sonsuz Döngüdeki Hayalet oyunu başladı!")
+
+while True:
+    komut = input("Komutunuzu girin ('boo' veya 'çıkış'): ").lower()
+
+    if komut == "boo":
+        print("Korktun mu?")
+    elif komut == "çıkış":
+        print("Oyun bitti hayalet gitti.")
+        break  # Döngüyü sonlandır
+    else:
+        print("Anlaşılmayan komut Tekrar dene")
+
+
+
+
+
+4. Rastgele Hava Durumu Simülatörü 
+
+import random
+
+sicaklik = random.randint(1, 30)
+
+print(f"Simüle Edilen Sıcaklık: {sicaklik} °C")
+
+if sicaklik < 10:
+    print("Hava soğuk montunu al")
+elif 10 <= sicaklik <= 25:
+    print("Hava güzel tadını çıkar")
+else:
+    print("Çok sıcak su içmeyi unutma")
